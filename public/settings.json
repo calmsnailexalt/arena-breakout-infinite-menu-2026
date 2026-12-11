@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ArenaBreakoutInfiniteMenu2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "rev": "hm3r-875d"
+}
