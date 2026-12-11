@@ -1,0 +1,7 @@
+# f7ea-d6aace
+luac.out
+*.luac
+dist/
+.DS_Store
+Thumbs.db
+# 3ueb-6520
